@@ -33,6 +33,10 @@ def gate_check(candidate: str) -> None:
         raise SystemExit("no padding at either end of the line")
     if not candidate.endswith("plant on me."):
         raise SystemExit("the plant is the last straw; it ends the line")
+    if not candidate.startswith("I die at 11:47 on purpose"):
+        raise SystemExit("the confession opens with the admission")
+    if " — " not in candidate:
+        raise SystemExit("the dash carries the final insult")
 
 
 def destination() -> Path:
